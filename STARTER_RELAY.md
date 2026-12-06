@@ -1,5 +1,7 @@
 # Spending guard and Relay handoff
 
+The shell `check` command performs one authenticated `GET /v1/limits` with the default proxy bypass and reports sanitized diagnostics only. It never enables inference.
+
 ## Operation policy
 
 Use for the NeuralDeep Drift API reference, separate token requirements and local chat-payload validation. Execution is blocked before network access until entitlement and remote-action budgets are verified.
